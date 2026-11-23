@@ -3,7 +3,7 @@
 Registro do que as métricas semanais ensinam. Atualizado pela rotina de segunda-feira.
 Cada linha traz a semana, a observação e o dado que a sustenta.
 
-(Conta nova: 29 seguidores em 12/11 e 13 conteúdos de feed. As 4 semanas de dados fecham no relatório de 16/11: a partir daqui os dados da conta pesam mais que os benchmarks, mas com alcance de 6 a 473 pessoas quase tudo ainda é hipótese. Detalhe em `relatorios/2026-10-30_leitura-inicial.md`, `relatorios/2026-11-02.md`, `relatorios/2026-11-09.md` e `relatorios/2026-11-16.md`.)
+(Conta nova: 30 seguidores em 19/11 e 13 conteúdos de feed (9 carrosséis, 4 reels). Os dados da conta pesam mais que os benchmarks desde o relatório de 16/11, mas com alcance de 10 a 475 pessoas quase tudo ainda é hipótese. Detalhe em `relatorios/2026-10-30_leitura-inicial.md`, `relatorios/2026-11-02.md`, `relatorios/2026-11-09.md`, `relatorios/2026-11-16.md` e `relatorios/2026-11-23.md`.)
 
 ## Semana de 20/10 a 30/10
 - Reel de custo da não automação alcançou 459 contas, o maior alcance da conta (Metricool, 30/10). Hipótese: reel é a porta de entrada para quem não segue.
@@ -56,3 +56,19 @@ Hipóteses (n pequeno, 4 semanas):
 - Horário da noite perdeu sustentação (reel das 18h = 26). A pauta de 23/11 usa 12h (reel), 18h (educativo) e 10h (prova) para ter mais pontos por horário.
 - Se carrosséis de nicho ficarem abaixo de 50 e reels abaixo de 100 por mais 2 semanas, tratar como problema de distribuição (checar "Status da conta" e % de não seguidores no app) antes de mexer em tema.
 Pendente com o Hélio: % de não seguidores, visitas ao perfil, toques no link e o resultado das enquetes/quizzes dos stories.
+
+## Semana de 16/11 a 22/11 (relatório de 23/11)
+Fatos:
+- Só 1 conteúdo de feed (carrossel case Fernanda, qui 19/11, 10h, com a cliente marcada como colaboradora) e 0 reels. Alcance diário somado 16 a 21/11: 158 contra 509 em 09 a 14/11 (-69%); views 668 contra 1.012 (-34%) (Metricool, 23/11). Sem post novo, o alcance diário foi 1 a 5.
+- Carrossel da Fernanda: alcance 116, 515 views, 30 interações (25,9%), 10 comentários, 1 envio (0,86%), 0 salvamentos, 1 seguidor atribuído. Os 5 carrosséis de nicho de 02 a 13/11 ficaram entre 10 e 25 (mediana 15). Foi o maior alcance de carrossel desde 30/10.
+- Os 2 cases de cliente real (reel Shalom 390 e carrossel Fernanda 116) ficaram acima de 5 dos 6 explicativos de Pix/NF-e/Black Friday de 28/10 a 13/11 (10 a 127).
+- Consolidação do Metricool mudou números antigos: reel Shalom 380 para 390 de alcance e 7 para 9 envios (2,31% do alcance, maior taxa da conta); carrosséis de 11/11 e 13/11 de 10 e 6 para 14 e 10.
+- Nada do que estava como rascunho em `pautas/` (reel 17/11, educativo 18/11, stories 16 e 18/11) foi ao ar. Nada agendado para 23 a 27/11. Stories: o Metricool marca 2 publicados em 19/11, mas não devolve alcance nem respostas.
+- Seguidores 29 para 30 (+1). Seguidores atribuídos a post em 5 semanas: 2 (Flávio e Fernanda).
+Hipóteses (n pequeno, 5 semanas):
+- A marcação da cliente como colaboradora pode ter levado o case à audiência dela (515 views para 116 de alcance, 10 comentários), mas o Metricool não mostra a origem das views e não sei se a colaboração foi aceita.
+- Case com cliente real e resultado visível parece alcançar mais que explicação de regra de Pix; só 2 peças a favor e ainda não separa "case" de "marcação do cliente".
+- Salvamento segue em 0 no formato "estrutura para lembrar" (Fernanda) e em 1 pessoa por post nos de nicho; o objeto para guardar ainda não provou nada.
+- Ritmo irregular (3, 4 e 1 conteúdo por semana) pode pesar tanto quanto tema; os dados não separam.
+- Gancho do reel: sem reel novo desde 12/11, sem dado novo; abertura com movimento desde 0,0 s continua sem teste.
+Pendente com o Hélio: % de não seguidores, visitas ao perfil, toques no link, "Status da conta", resultado dos stories de 19/11 e se a colaboração com @ffernanda.olvr foi aceita. Decisão sobre as 3 direções do relatório de 23/11 (case de cliente real, reel com teste de abertura, o que fazer na semana da Black Friday).
