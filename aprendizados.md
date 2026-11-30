@@ -3,7 +3,7 @@
 Registro do que as métricas semanais ensinam. Atualizado pela rotina de segunda-feira.
 Cada linha traz a semana, a observação e o dado que a sustenta.
 
-(Conta nova: 30 seguidores em 19/11 e 13 conteúdos de feed (9 carrosséis, 4 reels). Os dados da conta pesam mais que os benchmarks desde o relatório de 16/11, mas com alcance de 10 a 475 pessoas quase tudo ainda é hipótese. Detalhe em `relatorios/2026-10-30_leitura-inicial.md`, `relatorios/2026-11-02.md`, `relatorios/2026-11-09.md`, `relatorios/2026-11-16.md` e `relatorios/2026-11-23.md`.)
+(Conta nova: 31 seguidores em 26/11 e 13 conteúdos de feed (9 carrosséis, 4 reels), nenhum novo desde 19/11. Os dados da conta pesam mais que os benchmarks desde o relatório de 16/11, mas com alcance de 12 a 475 pessoas quase tudo ainda é hipótese. Detalhe em `relatorios/2026-10-30_leitura-inicial.md`, `relatorios/2026-11-02.md`, `relatorios/2026-11-09.md`, `relatorios/2026-11-16.md`, `relatorios/2026-11-23.md` e `relatorios/2026-11-30.md`.)
 
 ## Semana de 20/10 a 30/10
 - Reel de custo da não automação alcançou 459 contas, o maior alcance da conta (Metricool, 30/10). Hipótese: reel é a porta de entrada para quem não segue.
@@ -72,3 +72,17 @@ Hipóteses (n pequeno, 5 semanas):
 - Ritmo irregular (3, 4 e 1 conteúdo por semana) pode pesar tanto quanto tema; os dados não separam.
 - Gancho do reel: sem reel novo desde 12/11, sem dado novo; abertura com movimento desde 0,0 s continua sem teste.
 Pendente com o Hélio: % de não seguidores, visitas ao perfil, toques no link, "Status da conta", resultado dos stories de 19/11 e se a colaboração com @ffernanda.olvr foi aceita. Decisão sobre as 3 direções do relatório de 23/11 (case de cliente real, reel com teste de abertura, o que fazer na semana da Black Friday).
+
+## Semana de 23/11 a 29/11 (relatório de 30/11)
+Fatos:
+- 0 conteúdo de feed, 0 reels, stories sem dado. Alcance diário somado 23 a 28/11: 53 contra 158 em 16 a 21/11 (-66,5%) e 509 em 09 a 14/11 (-89,6%); views 104 contra 668; contas engajadas 1 contra 25 (Metricool, 30/11). Sem post novo, o alcance diário foi de 4 a 9 (24 a 28/11). Domingo 29/11 sem linha no Metricool.
+- 1 conteúdo em 14 dias (16 a 29/11), contra 4 em 09 a 15/11. Último post de feed: 19/11; último reel: 12/11. Nada agendado para 23/11 a 06/12. Black Friday (27/11) passou sem conteúdo.
+- Consolidação do Metricool: carrossel da Fernanda 116 para 146 de alcance (610 views, 10 comentários, 1 envio, 0 salvos); a conta teve 27, 26, 17 e 22 de alcance em 20 a 23/11 sem post novo, ou seja, o carrossel continuou sendo entregue por pelo menos 4 dias. Reel Shalom 390 para 395 de alcance e 9 para 10 envios (2,53% do alcance, maior taxa da conta). Carrossel de 13/11 10 para 12.
+- Os 5 carrosséis de explicativos de 02 a 13/11 ficaram entre 12 e 25 de alcance (mediana 15), 2 salvamentos no total (1 pessoa cada), 0 envios. Os 2 cases (395 e 146) ficaram acima de todos, exceto o carrossel de 28/10 (127) contra o da Fernanda.
+- Em 6 semanas: 4 salvamentos em 13 conteúdos (1 em cada de 4 posts) e 2 seguidores atribuídos a post. Seguidores 30 para 31 (+1, em 26/11, sem origem).
+Hipóteses (n pequeno, 6 semanas):
+- A conta não tem tráfego residual: sem post novo, a audiência some em 4 a 9 pessoas por dia. O ritmo (1 conteúdo em 14 dias) pode explicar a queda mais que o tema, mas os dados não separam um do outro.
+- Case com cliente real parece alcançar muito mais que explicativo de regra (395 e 146 contra 12 a 25), ainda sem separar "case" de "marcação do cliente como colaboradora" (cauda longa do carrossel da Fernanda pode vir da audiência dela; origem das views indisponível).
+- O gancho do reel segue sem dado novo (pulo de 72% a 79% nos 4 reels, nenhum reel novo desde 12/11); a abertura com movimento desde 0,0 s continua sem teste.
+- Se for problema de distribuição e não de tema, só o "Status da conta" e o % de não seguidores no app mostram. Pendente há 4 relatórios.
+Pendente com o Hélio: % de não seguidores, visitas ao perfil, toques no link, "Status da conta", resultado dos stories de 19/11 (e de qualquer story de 23 a 29/11), se a colaboração com @ffernanda.olvr foi aceita, e a decisão sobre as 3 direções do relatório de 30/11 (ritmo mínimo, cases de cliente real com autorização, reel com teste de abertura e destino dos rascunhos de `pautas/`).
