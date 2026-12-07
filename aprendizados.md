@@ -3,7 +3,7 @@
 Registro do que as métricas semanais ensinam. Atualizado pela rotina de segunda-feira.
 Cada linha traz a semana, a observação e o dado que a sustenta.
 
-(Conta nova: 31 seguidores em 26/11 e 13 conteúdos de feed (9 carrosséis, 4 reels), nenhum novo desde 19/11. Os dados da conta pesam mais que os benchmarks desde o relatório de 16/11, mas com alcance de 12 a 475 pessoas quase tudo ainda é hipótese. Detalhe em `relatorios/2026-10-30_leitura-inicial.md`, `relatorios/2026-11-02.md`, `relatorios/2026-11-09.md`, `relatorios/2026-11-16.md`, `relatorios/2026-11-23.md` e `relatorios/2026-11-30.md`.)
+(Conta nova: 31 seguidores em 05/12 e 13 conteúdos de feed (9 carrosséis, 4 reels), nenhum novo desde 19/11. Os dados da conta pesam mais que os benchmarks desde o relatório de 16/11, mas com alcance de 12 a 475 pessoas quase tudo ainda é hipótese. Detalhe em `relatorios/2026-10-30_leitura-inicial.md`, `relatorios/2026-11-02.md`, `relatorios/2026-11-09.md`, `relatorios/2026-11-16.md`, `relatorios/2026-11-23.md`, `relatorios/2026-11-30.md` e `relatorios/2026-12-07.md`.)
 
 ## Semana de 20/10 a 30/10
 - Reel de custo da não automação alcançou 459 contas, o maior alcance da conta (Metricool, 30/10). Hipótese: reel é a porta de entrada para quem não segue.
@@ -86,3 +86,18 @@ Hipóteses (n pequeno, 6 semanas):
 - O gancho do reel segue sem dado novo (pulo de 72% a 79% nos 4 reels, nenhum reel novo desde 12/11); a abertura com movimento desde 0,0 s continua sem teste.
 - Se for problema de distribuição e não de tema, só o "Status da conta" e o % de não seguidores no app mostram. Pendente há 4 relatórios.
 Pendente com o Hélio: % de não seguidores, visitas ao perfil, toques no link, "Status da conta", resultado dos stories de 19/11 (e de qualquer story de 23 a 29/11), se a colaboração com @ffernanda.olvr foi aceita, e a decisão sobre as 3 direções do relatório de 30/11 (ritmo mínimo, cases de cliente real com autorização, reel com teste de abertura e destino dos rascunhos de `pautas/`).
+
+## Semana de 30/11 a 06/12 (relatório de 07/12)
+Fatos:
+- 0 conteúdo de feed, 0 reels, nada agendado, stories sem dado. Alcance diário somado 30/11 a 05/12: 44 contra 53 em 23 a 28/11 (-17,0%), 158 em 16 a 21/11 (-72,2%) e 509 em 09 a 14/11 (-91,4%); views 90 contra 104, 668 e 1.012; contas engajadas 2 (Metricool, 07/12). Domingo 06/12 sem linha.
+- Sem post novo, o alcance diário foi de 2 a 9 (30/11 a 04/12), com 19 em 05/12 sem causa visível nos dados.
+- Último conteúdo de feed: 19/11 (18 dias). Último reel: 12/11 (25 dias). Média de 13 conteúdos em 7 semanas: 1,9 por semana.
+- Carrossel da Fernanda subiu de 146 para 186 de alcance e de 610 para 699 views entre as leituras de 30/11 e 07/12 (5º maior alcance da conta); os outros 12 conteúdos mudaram 0 ou 1. Reel Shalom 395, 10 envios (2,53%).
+- Os 5 carrosséis explicativos de 02 a 13/11 ficaram entre 13 e 25 de alcance (mediana 15). Os 2 cases de cliente real (395 e 186) ficaram 12 a 26 vezes acima dessa mediana.
+- Em 7 semanas: 4 salvamentos e 20 envios em 13 conteúdos, 2 seguidores atribuídos a post. Seguidores 31 no início e no fim da semana (+1 em 01/12, -1 em 05/12, sem origem).
+Hipóteses (n pequeno, 7 semanas):
+- Sem tráfego residual: sem post novo a audiência cai para 2 a 9 por dia. Os dados não separam ritmo de tema, de horário nem de distribuição, porque nunca houve uma semana com 3 conteúdos para comparar.
+- A cauda do carrossel da Fernanda (+40 de alcance em uma semana, 18 dias depois de publicado) pode vir da audiência dela, de compartilhamento ou de recomendação; o Metricool não mostra origem.
+- Case com cliente real parece alcançar bem mais que explicativo de regra, sem separar "case" de "marcação do cliente" nem de "reel".
+- Gancho do reel: sem reel novo desde 12/11, sem dado novo; abertura com movimento desde 0,0 s continua sem teste.
+Pendente com o Hélio (5º relatório): % de não seguidores, visitas ao perfil, toques no link, "Status da conta", origem do alcance do carrossel da Fernanda e do pico de 05/12, resultado dos stories, se a colaboração com @ffernanda.olvr foi aceita, e a decisão sobre as 3 direções do relatório de 07/12 (ritmo mínimo, cases de cliente real com autorização, reel com teste de abertura e destino dos rascunhos de `pautas/`).
